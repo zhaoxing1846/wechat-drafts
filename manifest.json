@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "sciadv-adl2882-aos",
+      "title": "真的人类嗅觉受体+有机突触：按碳链长度认出4种短链脂肪酸",
+      "paper": "Song et al., Science Advances (2024) 10(21), DOI 10.1126/sciadv.adl2882",
+      "created_at": "2026-11-30T09:24:00+08:00",
+      "sha256": "e799ff29f9e00a3e4d5c551ac2bb071656e38bd12f7f82d80168a1b4fcf74715",
+      "size_bytes": 1313534,
+      "format": "zip-base64",
+      "path": "jobs/sciadv-adl2882-aos/package.zip.b64"
+    },
+    {
       "id": "s42765-00754-7-oect",
       "title": "导电聚合物“岛”：让固态有机电化学晶体管闻出5种气体",
       "paper": "Zhang et al., Advanced Fiber Materials (2026) 8(6), DOI 10.1007/s42765-026-00754-7",
