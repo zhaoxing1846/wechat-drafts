@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s41467-76850-ptno2",
+      "title": "向细胞内吞学习：铂单原子局部富集，NO₂检测550天只衰减4.6%",
+      "paper": "Jia et al., Nature Communications (2026) 17:9949, DOI 10.1038/s41467-026-76850-4",
+      "created_at": "2026-12-01T09:20:00+08:00",
+      "sha256": "a528cf26f82ccb6fc5330696422e39c021d0e7bf14ebe07c028a3905356d5f24",
+      "size_bytes": 3036981,
+      "format": "zip-base64",
+      "path": "jobs/s41467-76850-ptno2/package.zip.b64"
+    },
+    {
       "id": "acsomega-enose-baijiu",
       "title": "电子鼻能代替人鼻吗？用白酒做考题，MOS传感器这样回答",
       "paper": "Li et al., ACS Omega (2023) 8(18), 16356-16363, DOI 10.1021/acsomega.3c01140",
