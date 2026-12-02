@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s44182-00104-fasensor",
+      "title": "能弯曲的“电子鼻”：紫外光照着水凝胶，室温认出甲酸",
+      "paper": "Zhang et al., npj Robotics (2026) 4:41, DOI 10.1038/s44182-026-00104-0",
+      "created_at": "2026-12-02T10:36:00+08:00",
+      "sha256": "69d15f992af0f2618041af75de7f99f2a357518c50c022b7c9d44618a566b81e",
+      "size_bytes": 1477137,
+      "format": "zip-base64",
+      "path": "jobs/s44182-00104-fasensor/package.zip.b64"
+    },
+    {
       "id": "s41467-76850-ptno2",
       "title": "向细胞内吞学习：铂单原子局部富集，NO₂检测550天只衰减4.6%",
       "paper": "Jia et al., Nature Communications (2026) 17:9949, DOI 10.1038/s41467-026-76850-4",
