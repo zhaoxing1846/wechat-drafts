@@ -1,6 +1,14 @@
 {
   "jobs": [
     {
+      "id": "s44460-00159-transport",
+      "title": "同一种材料分清 35 种气体：让气流来“编码”",
+      "paper": "Zhang et al., Nature Sensors (2026), DOI 10.1038/s44460-026-00159-4",
+      "sha256": "fe3ac4407b03e0ff801aa1bdc2a50577f98a0bdbddc74efb72eadc736cf71953",
+      "size_bytes": 1685231,
+      "created_at": "2026-12-05T11:46:00+08:00"
+    },
+    {
       "id": "s41467-68940-bioce",
       "title": "果蝇复眼搬上无人机：1027个小眼，又看又闻",
       "paper": "Wang et al., Nature Communications (2026) 17:2259, DOI 10.1038/s41467-026-68940-0",
