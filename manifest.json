@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s41467-68940-bioce",
+      "title": "果蝇复眼搬上无人机：1027个小眼，又看又闻",
+      "paper": "Wang et al., Nature Communications (2026) 17:2259, DOI 10.1038/s41467-026-68940-0",
+      "created_at": "2026-12-05T11:28:00+08:00",
+      "sha256": "65c27bf4c609aecf9d0b3a0075c6da24e1d457e85ff81923d75241806a9e6209",
+      "size_bytes": 2120814,
+      "format": "zip-base64",
+      "path": "jobs/s41467-68940-bioce/package.zip.b64"
+    },
+    {
       "id": "s41378-01333-osn",
       "title": "一片晶圆上的“嗅觉神经元”：NO₂检出限0.5 ppb",
       "paper": "Zhang et al., Microsystems & Nanoengineering (2026) 12:211, DOI 10.1038/s41378-026-01333-x",
