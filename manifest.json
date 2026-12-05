@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s41378-01333-osn",
+      "title": "一片晶圆上的“嗅觉神经元”：NO₂检出限0.5 ppb",
+      "paper": "Zhang et al., Microsystems & Nanoengineering (2026) 12:211, DOI 10.1038/s41378-026-01333-x",
+      "created_at": "2026-12-05T11:22:00+08:00",
+      "sha256": "ce3adfe9df47effcab3d7d487329b0b929a096923ba6f1baea71d1901496f777",
+      "size_bytes": 1362341,
+      "format": "zip-base64",
+      "path": "jobs/s41378-01333-osn/package.zip.b64"
+    },
+    {
       "id": "s44182-00104-fasensor",
       "title": "能弯曲的“电子鼻”：紫外光照着水凝胶，室温认出甲酸",
       "paper": "Zhang et al., npj Robotics (2026) 4:41, DOI 10.1038/s44182-026-00104-0",
