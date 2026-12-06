@@ -1,6 +1,14 @@
 {
   "jobs": [
     {
+      "id": "s44460-00162-waveform",
+      "title": "给气体信号“画波形”：8 种分子，10 种气体全分清",
+      "paper": "Liu et al., Nature Sensors (2026), DOI 10.1038/s44460-026-00162-9",
+      "sha256": "926c99ce8217bdac94d336d6080de6daff4db98a007d472ac4e56afaf1611811",
+      "size_bytes": 2715384,
+      "created_at": "2026-12-06T22:10:00+08:00"
+    },
+    {
       "id": "s44460-00159-transport",
       "title": "同一种材料分清 35 种气体：让气流来“编码”",
       "paper": "Zhang et al., Nature Sensors (2026), DOI 10.1038/s44460-026-00159-4",
