@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "exp-20250609-olfactory-fibres",
+      "title": "会“闻”氨气的仿生纤维：4 秒响应，45 ppb 就能检出",
+      "paper": "Liu et al., Exploration (2026), DOI 10.1002/EXP.20250609",
+      "sha256": "b4f26ea2951f8c3a357e4835857c460a984a65c8256839b72c71959d340105d1",
+      "size_bytes": 737360,
+      "created_at": "2026-12-08T09:22:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/exp-20250609-olfactory-fibres/package.zip.b64"
+    },
+    {
       "id": "s44460-00162-waveform",
       "title": "给气体信号“画波形”：8 种分子，10 种气体全分清",
       "paper": "Liu et al., Nature Sensors (2026), DOI 10.1038/s44460-026-00162-9",
