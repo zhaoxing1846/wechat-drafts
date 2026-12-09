@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "xcrp-103548-mems-enose",
+      "title": "5 个传感器认出 6 种毒气：温度一变，指纹就现形",
+      "paper": "Li et al., Cell Reports Physical Science 7(10), 103548 (2026), DOI 10.1016/j.xcrp.2026.103548",
+      "sha256": "ccf24c7e6e7b9e29ac024819832d2d32855df15e8583d5f421a7611d70581845",
+      "size_bytes": 2062261,
+      "created_at": "2026-12-09T14:15:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/xcrp-103548-mems-enose/package.zip.b64"
+    },
+    {
       "id": "exp-20250609-olfactory-fibres",
       "title": "会“闻”氨气的仿生纤维：4 秒响应，45 ppb 就能检出",
       "paper": "Liu et al., Exploration (2026), DOI 10.1002/EXP.20250609",
