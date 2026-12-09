@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "adma-75997-photonic-nose",
+      "title": "换 DNA 序列就换“鼻子”：光子鼻分清 20 种气味",
+      "paper": "Yoon et al., Advanced Materials e75997 (2026), DOI 10.1002/adma.75997",
+      "sha256": "2e4869a517972483c500e319114016a773d2dd850db9ab48b2df3aeeacc67134",
+      "size_bytes": 2292500,
+      "created_at": "2026-12-09T14:30:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/adma-75997-photonic-nose/package.zip.b64"
+    },
+    {
       "id": "xcrp-103548-mems-enose",
       "title": "5 个传感器认出 6 种毒气：温度一变，指纹就现形",
       "paper": "Li et al., Cell Reports Physical Science 7(10), 103548 (2026), DOI 10.1016/j.xcrp.2026.103548",
