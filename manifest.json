@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "pnas-2531153123-pmsno2",
+      "title": "单传感器分清 6 种气体：脉冲加热的“超调峰”是关键",
+      "paper": "Chen et al., PNAS 123(12) (2026), DOI 10.1073/pnas.2531153123",
+      "sha256": "afdd56cf00ace79d0d4f8d0ec418f08e16cb1e7245d81959eefa02100aa3baaa",
+      "size_bytes": 1217740,
+      "created_at": "2026-12-10T09:34:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/pnas-2531153123-pmsno2/package.zip.b64"
+    },
+    {
       "id": "adma-75997-photonic-nose",
       "title": "换 DNA 序列就换“鼻子”：光子鼻分清 20 种气味",
       "paper": "Yoon et al., Advanced Materials e75997 (2026), DOI 10.1002/adma.75997",
