@@ -1,6 +1,14 @@
 {
   "jobs": [
     {
+      "id": "review-rt-gas-sensors",
+      "title": "不用加热也能又快又灵：室温气体传感器综述精读",
+      "author": "Dunan Hu",
+      "sha256": "4c4f3f4dcb2407d166ac0ed9a8d4e1c381f62a08ac9a9ed98c86c039b21258c9",
+      "size": 1030667,
+      "package": "jobs/review-rt-gas-sensors/package.zip.b64"
+    },
+    {
       "id": "s41467-42959-nh3-mof",
       "title": "25 ppb、5 秒响应：Hoffmann 型 MOF 室温氨气传感器",
       "paper": "Wang et al., Nat. Commun. 14, 7261 (2023), DOI 10.1038/s41467-023-42959-z",
