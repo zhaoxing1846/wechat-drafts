@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s41467-76707-h2s-wireless",
+      "title": "响应超 10000%、0.328 ppb 就报警：MOF 衍生 ZnO 无线硫化氢传感器",
+      "paper": "Wang et al., Nat. Commun. 17, 10251 (2026), DOI 10.1038/s41467-026-76707-w",
+      "sha256": "8828aa04b44860cd81a07254177778e5b5ad3b5c3bc43b6ab072a88a8f37aad7",
+      "size_bytes": 1140294,
+      "created_at": "2026-12-11T09:39:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/s41467-76707-h2s-wireless/package.zip.b64"
+    },
+    {
       "id": "pnas-2531153123-pmsno2",
       "title": "单传感器分清 6 种气体：脉冲加热的“超调峰”是关键",
       "paper": "Chen et al., PNAS 123(12) (2026), DOI 10.1073/pnas.2531153123",
