@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s41467-42959-nh3-mof",
+      "title": "25 ppb、5 秒响应：Hoffmann 型 MOF 室温氨气传感器",
+      "paper": "Wang et al., Nat. Commun. 14, 7261 (2023), DOI 10.1038/s41467-023-42959-z",
+      "sha256": "50b4cb188ef9b64afb56e4f7afffd1c3a68490856e88e270d6cbbafe59928dda",
+      "size_bytes": 741016,
+      "created_at": "2026-12-11T09:58:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/s41467-42959-nh3-mof/package.zip.b64"
+    },
+    {
       "id": "s41467-67708-h2-pdco",
       "title": "0.4 秒响应、40 ppb 检出：富勒烯修饰的 PdCo 纳米电阻网络氢气传感器",
       "paper": "Ngo et al., Nat. Commun. 17, 977 (2025), DOI 10.1038/s41467-025-67708-2",
