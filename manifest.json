@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s43016-00750-spoilage",
+      "title": "2×2 cm²、无电池、手机读数：微型无线传感器实时监测肉类腐败",
+      "paper": "Istif et al., Nature Food 4, 427-436 (2023), DOI 10.1038/s43016-023-00750-9",
+      "sha256": "5a16350fde549d9ea0538b5bf35b2411c18d6de0659d815973fc623532c9bd8c",
+      "size_bytes": 549834,
+      "created_at": "2026-12-12T10:50:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/s43016-00750-spoilage/package.zip.b64"
+    },
+    {
       "id": "review-food-olfaction",
       "title": "给食品装个“鼻子”：AI 机器嗅觉监测新鲜度、冷链与加工全链条",
       "paper": "Gao et al., Food Chemistry 529 (2026) 150964, DOI 10.1016/j.foodchem.2026.150964",
