@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "review-neuromorphic-gas",
+      "title": "气体传感器进化为神经形态系统：从被动检测到存内嗅觉",
+      "paper": "Dominguez et al., Advanced Electronic Materials 12(2) (2026), DOI 10.1002/aelm.202500639",
+      "sha256": "949e4e680c0e5dec23ac0b700f2dff95c1d32b32d26369f1443977cb48519a41",
+      "size_bytes": 1026284,
+      "created_at": "2026-12-14T09:35:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/review-neuromorphic-gas/package.zip.b64"
+    },
+    {
       "id": "s43016-00750-spoilage",
       "title": "2×2 cm²、无电池、手机读数：微型无线传感器实时监测肉类腐败",
       "paper": "Istif et al., Nature Food 4, 427-436 (2023), DOI 10.1038/s43016-023-00750-9",
