@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "acsami-6c17186-humidity",
+      "title": "不是不怕湿度，而是能补偿湿度：Pd-CuCrO₂/Ag-Fe₂O₃ 双区阻抗传感 + 机器学习定量 H₂S",
+      "paper": "Kumar & Kumar, ACS Applied Materials & Interfaces (2026), DOI 10.1021/acsami.6c17186",
+      "sha256": "3bccbda4a186ab0879a332c03963a3fa9718e0f0052bd853ed05f189df1bdbb1",
+      "size_bytes": 1630002,
+      "created_at": "2026-12-14T15:56:44+08:00",
+      "format": "zip-base64",
+      "path": "jobs/acsami-6c17186-humidity/package.zip.b64"
+    },
+    {
       "id": "s41467-52567-olfactory-memory",
       "title": "闻过不忘：导电 MOF 人工嗅觉记忆系统，对醛类长期记忆、对醇类短期记忆",
       "paper": "Yin et al., Nature Communications 15, 8409 (2024), DOI 10.1038/s41467-024-52567-0",
