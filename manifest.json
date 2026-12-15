@@ -1,14 +1,14 @@
 {
   "jobs": [
     {
-      "id": "acsami-6c17186-humidity",
-      "title": "不是不怕湿度，而是能补偿湿度：Pd-CuCrO₂/Ag-Fe₂O₃ 双区阻抗传感 + 机器学习定量 H₂S",
-      "paper": "Kumar & Kumar, ACS Applied Materials & Interfaces (2026), DOI 10.1021/acsami.6c17186",
-      "sha256": "3bccbda4a186ab0879a332c03963a3fa9718e0f0052bd853ed05f189df1bdbb1",
-      "size_bytes": 1630002,
-      "created_at": "2026-12-14T15:56:44+08:00",
+      "id": "acsnano-5c03601-celig",
+      "title": "一束激光写出电子鼻：原位氧化铈纳米颗粒-激光诱导石墨烯阵列，室温分辨九种香料气味",
+      "paper": "Lim et al., ACS Nano 19(18), 17850-17861 (2025), DOI 10.1021/acsnano.5c03601",
+      "sha256": "45475b7276fb280e546bd6069e45eaf3cb0a7e51f89cfcde012cd4cc72c38e13",
+      "size_bytes": 1582005,
+      "created_at": "2026-12-15T09:25:00+08:00",
       "format": "zip-base64",
-      "path": "jobs/acsami-6c17186-humidity/package.zip.b64"
+      "path": "jobs/acsnano-5c03601-celig/package.zip.b64"
     },
     {
       "id": "s41467-52567-olfactory-memory",
