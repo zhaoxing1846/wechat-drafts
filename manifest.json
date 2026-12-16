@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "advs-202501293-sno2-hbnc",
+      "title": "变异系数压到 5% 以下：人字形 SnO₂ 纳米柱阵列 + 深度学习，99.5% 识别七种气体",
+      "paper": "Cho et al., Advanced Science 12(25), 2501293 (2025), DOI 10.1002/advs.202501293",
+      "sha256": "d8eb20a42d7f402ccfd3c0044a7f9185e9d05e3851612c1e39d50c30da7312ca",
+      "size_bytes": 2803226,
+      "created_at": "2026-12-16T10:20:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/advs-202501293-sno2-hbnc/package.zip.b64"
+    },
+    {
       "id": "acsnano-5c03601-celig",
       "title": "一束激光写出电子鼻：原位氧化铈纳米颗粒-激光诱导石墨烯阵列，室温分辨九种香料气味",
       "paper": "Lim et al., ACS Nano 19(18), 17850-17861 (2025), DOI 10.1021/acsnano.5c03601",
