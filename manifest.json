@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "science-ade4401-pom",
+      "title": "给气味画一张地图：主气味图（POM）以人类水平描述新分子，并统一多种嗅觉任务",
+      "paper": "Lee et al., Science 381(6661), 999-1006 (2023), DOI 10.1126/science.ade4401",
+      "sha256": "68417d35696c82835b49bfd33d95ec1fed40c7ac19f8416ab3da299446812b46",
+      "size_bytes": 1598513,
+      "created_at": "2026-12-17T14:15:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/science-ade4401-pom/package.zip.b64"
+    },
+    {
       "id": "advs-202501293-sno2-hbnc",
       "title": "变异系数压到 5% 以下：人字形 SnO₂ 纳米柱阵列 + 深度学习，99.5% 识别七种气体",
       "paper": "Cho et al., Advanced Science 12(25), 2501293 (2025), DOI 10.1002/advs.202501293",
