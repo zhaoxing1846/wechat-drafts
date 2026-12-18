@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s41467-64199-kinetic-mof",
+      "title": "不比吸附量，比扩散速度：MOF 动力学选择性让单个传感器分开并定量混合 VOC",
+      "paper": "Matavz et al., Nature Communications 16, 8347 (2025), DOI 10.1038/s41467-025-64199-z",
+      "sha256": "4697a69826e0471a03d54585c8f614d29a45ca4545ee1bf56d8d75345c85853b",
+      "size_bytes": 755917,
+      "created_at": "2026-12-18T10:25:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/s41467-64199-kinetic-mof/package.zip.b64"
+    },
+    {
       "id": "science-ade4401-pom",
       "title": "给气味画一张地图：主气味图（POM）以人类水平描述新分子，并统一多种嗅觉任务",
       "paper": "Lee et al., Science 381(6661), 999-1006 (2023), DOI 10.1126/science.ade4401",
