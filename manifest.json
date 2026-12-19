@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s44460-00115-predictive-design",
+      "title": "终结试错：Nature Sensors 提出气体传感材料的双环预测性设计框架",
+      "paper": "Kim et al., Nature Sensors Perspective (2026), DOI 10.1038/s44460-026-00115-2",
+      "sha256": "d66a04ecb1473215d9cac340db15fa079e44a9dc43742ff3457ae89f2c6e5a30",
+      "size_bytes": 929349,
+      "created_at": "2026-12-19T15:05:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/s44460-00115-predictive-design/package.zip.b64"
+    },
+    {
       "id": "s41467-64199-kinetic-mof",
       "title": "不比吸附量，比扩散速度：MOF 动力学选择性让单个传感器分开并定量混合 VOC",
       "paper": "Matavz et al., Nature Communications 16, 8347 (2025), DOI 10.1038/s41467-025-64199-z",
