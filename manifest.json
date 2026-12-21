@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s44460-00061-multisensory",
+      "title": "把触觉、嗅觉、味觉也传过去：沉浸式多感官通信的传感器综述",
+      "paper": "Gao et al., Nature Sensors Review (2026), DOI 10.1038/s44460-026-00061-z",
+      "sha256": "a8b44773cebbb3d3d3dcd0c5cfe87cea8f33b38aca98f55d8880f3e8edb316f1",
+      "size_bytes": 995614,
+      "created_at": "2026-12-21T20:20:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/s44460-00061-multisensory/package.zip.b64"
+    },
+    {
       "id": "s44460-00115-predictive-design",
       "title": "终结试错：Nature Sensors 提出气体传感材料的双环预测性设计框架",
       "paper": "Kim et al., Nature Sensors Perspective (2026), DOI 10.1038/s44460-026-00115-2",
