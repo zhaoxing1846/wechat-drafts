@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "s41467-80104-hhtp-nfc",
+      "title": "把导电 MOF 做成贴纸：2 英寸柔性薄膜 + NFC，无电池测氨气",
+      "paper": "Jiang et al., Nature Communications (2026), DOI 10.1038/s41467-026-80104-8",
+      "sha256": "4818314d544ebba7c4fc75ff2977a9309c2418cfba9c24a313125e4e260a3da8",
+      "size_bytes": 1742843,
+      "created_at": "2026-12-22T11:25:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/s41467-80104-hhtp-nfc/package.zip.b64"
+    },
+    {
       "id": "adma-202521410-aroma",
       "title": "闻出是什么，也闻出在哪里：受体仿生立体嗅觉 AROMA",
       "paper": "Zhang et al., Advanced Materials 38, e21410 (2026), DOI 10.1002/adma.202521410",
