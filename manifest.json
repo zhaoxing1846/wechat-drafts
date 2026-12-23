@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "acssensors-6c04199-mos2-fet",
+      "title": "一个晶体管读出九个参数：单只 MoS₂ FET 多参数电学编码识别四种气体",
+      "paper": "Ding et al., ACS Sensors (2026), DOI 10.1021/acssensors.6c04199",
+      "sha256": "118e4dbdf01835a841d7a7a1e7976903943bd5b530debfb75ba166972d0123c0",
+      "size_bytes": 954063,
+      "created_at": "2026-12-23T10:10:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/acssensors-6c04199-mos2-fet/package.zip.b64"
+    },
+    {
       "id": "adma-202521410-aroma-v2",
       "title": "闻出是什么，也闻出在哪里：受体仿生立体嗅觉 AROMA",
       "paper": "Zhang et al., Advanced Materials 38, e21410 (2026), DOI 10.1002/adma.202521410 (repush v2, user accidentally deleted content)",
