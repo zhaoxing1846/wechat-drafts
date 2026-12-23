@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "adma-202508411-ic-compatible",
+      "title": "传感器做得再灵敏，也得能进产线：IC 兼容制造 Perspective",
+      "paper": "Deng et al., Advanced Materials 38, e08411 (2026), DOI 10.1002/adma.202508411 (Perspective)",
+      "sha256": "87a6a53b2489099f1c15cdd911d35dd6f93be9394c4346092f15ba47e4f152a8",
+      "size_bytes": 1254722,
+      "created_at": "2026-12-23T10:49:27+08:00",
+      "format": "zip-base64",
+      "path": "jobs/adma-202508411-ic-compatible/package.zip.b64"
+    },
+    {
       "id": "acssensors-6c04199-mos2-fet",
       "title": "一个晶体管读出九个参数：单只 MoS₂ FET 多参数电学编码识别四种气体",
       "paper": "Ding et al., ACS Sensors (2026), DOI 10.1021/acssensors.6c04199",
