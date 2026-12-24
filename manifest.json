@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "adfm-79370-chiral-synapse",
+      "title": "鼻子分左右手：轴手性小分子人工嗅觉突触识别气相对映体，光照还能帮忙",
+      "paper": "Wu et al., Advanced Functional Materials (2026), e79370, DOI 10.1002/adfm.79370",
+      "sha256": "b16c10e4988dccad85faf89f6b6ea99845d645bf21f2928521fac9d90b35df18",
+      "size_bytes": 1421945,
+      "created_at": "2026-12-24T09:52:44+08:00",
+      "format": "zip-base64",
+      "path": "jobs/adfm-79370-chiral-synapse/package.zip.b64"
+    },
+    {
       "id": "adma-202508411-ic-compatible",
       "title": "传感器做得再灵敏，也得能进产线：IC 兼容制造 Perspective",
       "paper": "Deng et al., Advanced Materials 38, e08411 (2026), DOI 10.1002/adma.202508411 (Perspective)",
