@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "adfm-77649-monolithic-aon",
+      "title": "不用编码电路，氢气脉冲直接当突触信号：单片人工嗅觉神经元",
+      "paper": "Lu et al., Advanced Functional Materials 36, e77649 (2026), DOI 10.1002/adfm.77649",
+      "sha256": "eb9da1e509a8f631be1deee85f815cd8726c5eeb7a3bd4bcf661932d8effcdbe",
+      "size_bytes": 1644776,
+      "created_at": "2026-12-25T09:36:35+08:00",
+      "format": "zip-base64",
+      "path": "jobs/adfm-77649-monolithic-aon/package.zip.b64"
+    },
+    {
       "id": "adfm-79370-chiral-synapse",
       "title": "鼻子分左右手：轴手性小分子人工嗅觉突触识别气相对映体，光照还能帮忙",
       "paper": "Wu et al., Advanced Functional Materials (2026), e79370, DOI 10.1002/adfm.79370",
