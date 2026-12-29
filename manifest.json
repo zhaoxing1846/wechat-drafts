@@ -1,6 +1,16 @@
 {
   "jobs": [
     {
+      "id": "adma-75089-pmmo-olfactory",
+      "title": "同一种孔道、七种化学环境：周期介孔金属氧化物阵列识别七种危险气体，还能闻呼出气筛糖尿病",
+      "paper": "Deng et al., Advanced Materials 38, e75089 (2026), DOI 10.1002/adma.75089",
+      "sha256": "cdfe623d85318d9ed028995c36095d8823d24ff87072eb9d66f6d97603495a62",
+      "size_bytes": 2782416,
+      "created_at": "2026-12-29T09:21:00+08:00",
+      "format": "zip-base64",
+      "path": "jobs/adma-75089-pmmo-olfactory/package.zip.b64"
+    },
+    {
       "id": "acssensors-6c01545-plant-vac-v2",
       "title": "茶树被虫咬会喊疼，电子鼻听到了：温度调制阵列测植物挥发物",
       "paper": "Cheng et al., ACS Sensors 2026, 11, 11692-11703, DOI 10.1021/acssensors.6c01545 (repush v2, fix img tags)",
