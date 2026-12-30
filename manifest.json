@@ -415,6 +415,16 @@
       "size_bytes": 1345704,
       "format": "zip-base64",
       "path": "jobs/wang2023-v2/package.zip.b64"
+    },
+    {
+      "id": "s44287-neuromorphic-chips",
+      "title": "把鼻子做成芯片：神经形态嗅觉感知芯片综述",
+      "paper": "Zhao et al., Nature Reviews Electrical Engineering 2, 755-772 (2025), DOI 10.1038/s44287-025-00214-1",
+      "created_at": "2026-12-30T09:41:59+08:00",
+      "sha256": "b4333a6e1cdb58163633daf09b206e3e588ce45a4f43375b6f35ce7dea2f00c9",
+      "size_bytes": 1355875,
+      "format": "zip-base64",
+      "path": "jobs/s44287-neuromorphic-chips/package.zip.b64"
     }
   ]
 }
