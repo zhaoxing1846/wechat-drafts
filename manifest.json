@@ -1,430 +1,440 @@
 {
-  "jobs": [
-    {
-      "id": "adma-75089-pmmo-olfactory",
-      "title": "同一种孔道、七种化学环境：周期介孔金属氧化物阵列识别七种危险气体，还能闻呼出气筛糖尿病",
-      "paper": "Deng et al., Advanced Materials 38, e75089 (2026), DOI 10.1002/adma.75089",
-      "sha256": "cdfe623d85318d9ed028995c36095d8823d24ff87072eb9d66f6d97603495a62",
-      "size_bytes": 2782416,
-      "created_at": "2026-12-29T09:21:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/adma-75089-pmmo-olfactory/package.zip.b64"
-    },
-    {
-      "id": "acssensors-6c01545-plant-vac-v2",
-      "title": "茶树被虫咬会喊疼，电子鼻听到了：温度调制阵列测植物挥发物",
-      "paper": "Cheng et al., ACS Sensors 2026, 11, 11692-11703, DOI 10.1021/acssensors.6c01545 (repush v2, fix img tags)",
-      "sha256": "989e4847789782c3192219947972479fc4efdb1e370e6635fcc36b40bb7d4f77",
-      "size_bytes": 2536825,
-      "created_at": "2026-12-28T09:55:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/acssensors-6c01545-plant-vac-v2/package.zip.b64"
-    },
-    {
-      "id": "acssensors-6c01545-plant-vac",
-      "title": "茶树被虫咬会喊疼，电子鼻听到了：温度调制阵列测植物挥发物",
-      "paper": "Cheng et al., ACS Sensors 11, 11692-11703 (2026), DOI 10.1021/acssensors.6c01545",
-      "sha256": "9bb3fbf53ecd757ca25bcb6215a073cdb2e8e2c543f356d5ffbe22fccc144904",
-      "size_bytes": 2534264,
-      "created_at": "2026-12-28T09:15:14+08:00",
-      "format": "zip-base64",
-      "path": "jobs/acssensors-6c01545-plant-vac/package.zip.b64"
-    },
-    {
-      "id": "adfm-77649-monolithic-aon",
-      "title": "不用编码电路，氢气脉冲直接当突触信号：单片人工嗅觉神经元",
-      "paper": "Lu et al., Advanced Functional Materials 36, e77649 (2026), DOI 10.1002/adfm.77649",
-      "sha256": "eb9da1e509a8f631be1deee85f815cd8726c5eeb7a3bd4bcf661932d8effcdbe",
-      "size_bytes": 1644776,
-      "created_at": "2026-12-25T09:36:35+08:00",
-      "format": "zip-base64",
-      "path": "jobs/adfm-77649-monolithic-aon/package.zip.b64"
-    },
-    {
-      "id": "adfm-79370-chiral-synapse",
-      "title": "鼻子分左右手：轴手性小分子人工嗅觉突触识别气相对映体，光照还能帮忙",
-      "paper": "Wu et al., Advanced Functional Materials (2026), e79370, DOI 10.1002/adfm.79370",
-      "sha256": "b16c10e4988dccad85faf89f6b6ea99845d645bf21f2928521fac9d90b35df18",
-      "size_bytes": 1421945,
-      "created_at": "2026-12-24T09:52:44+08:00",
-      "format": "zip-base64",
-      "path": "jobs/adfm-79370-chiral-synapse/package.zip.b64"
-    },
-    {
-      "id": "adma-202508411-ic-compatible",
-      "title": "传感器做得再灵敏，也得能进产线：IC 兼容制造 Perspective",
-      "paper": "Deng et al., Advanced Materials 38, e08411 (2026), DOI 10.1002/adma.202508411 (Perspective)",
-      "sha256": "87a6a53b2489099f1c15cdd911d35dd6f93be9394c4346092f15ba47e4f152a8",
-      "size_bytes": 1254722,
-      "created_at": "2026-12-23T10:49:27+08:00",
-      "format": "zip-base64",
-      "path": "jobs/adma-202508411-ic-compatible/package.zip.b64"
-    },
-    {
-      "id": "acssensors-6c04199-mos2-fet",
-      "title": "一个晶体管读出九个参数：单只 MoS₂ FET 多参数电学编码识别四种气体",
-      "paper": "Ding et al., ACS Sensors (2026), DOI 10.1021/acssensors.6c04199",
-      "sha256": "118e4dbdf01835a841d7a7a1e7976903943bd5b530debfb75ba166972d0123c0",
-      "size_bytes": 954063,
-      "created_at": "2026-12-23T10:10:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/acssensors-6c04199-mos2-fet/package.zip.b64"
-    },
-    {
-      "id": "adma-202521410-aroma-v2",
-      "title": "闻出是什么，也闻出在哪里：受体仿生立体嗅觉 AROMA",
-      "paper": "Zhang et al., Advanced Materials 38, e21410 (2026), DOI 10.1002/adma.202521410 (repush v2, user accidentally deleted content)",
-      "sha256": "4f8253278fc1150bf03e9b7a59a3dd9f55e73990caa68bc6d97f00a5313f1526",
-      "size_bytes": 1543921,
-      "created_at": "2026-12-22T11:25:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/adma-202521410-aroma-v2/package.zip.b64"
-    },
-    {
-      "id": "s41467-80104-hhtp-nfc",
-      "title": "把导电 MOF 做成贴纸：2 英寸柔性薄膜 + NFC，无电池测氨气",
-      "paper": "Jiang et al., Nature Communications (2026), DOI 10.1038/s41467-026-80104-8",
-      "sha256": "4818314d544ebba7c4fc75ff2977a9309c2418cfba9c24a313125e4e260a3da8",
-      "size_bytes": 1742843,
-      "created_at": "2026-12-22T11:25:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s41467-80104-hhtp-nfc/package.zip.b64"
-    },
-    {
-      "id": "adma-202521410-aroma",
-      "title": "闻出是什么，也闻出在哪里：受体仿生立体嗅觉 AROMA",
-      "paper": "Zhang et al., Advanced Materials 38, e21410 (2026), DOI 10.1002/adma.202521410",
-      "sha256": "4f8253278fc1150bf03e9b7a59a3dd9f55e73990caa68bc6d97f00a5313f1526",
-      "size_bytes": 1543921,
-      "created_at": "2026-12-22T11:20:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/adma-202521410-aroma/package.zip.b64"
-    },
-    {
-      "id": "s44460-00061-multisensory",
-      "title": "把触觉、嗅觉、味觉也传过去：沉浸式多感官通信的传感器综述",
-      "paper": "Gao et al., Nature Sensors Review (2026), DOI 10.1038/s44460-026-00061-z",
-      "sha256": "a8b44773cebbb3d3d3dcd0c5cfe87cea8f33b38aca98f55d8880f3e8edb316f1",
-      "size_bytes": 995614,
-      "created_at": "2026-12-21T20:20:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s44460-00061-multisensory/package.zip.b64"
-    },
-    {
-      "id": "s44460-00115-predictive-design",
-      "title": "终结试错：Nature Sensors 提出气体传感材料的双环预测性设计框架",
-      "paper": "Kim et al., Nature Sensors Perspective (2026), DOI 10.1038/s44460-026-00115-2",
-      "sha256": "d66a04ecb1473215d9cac340db15fa079e44a9dc43742ff3457ae89f2c6e5a30",
-      "size_bytes": 929349,
-      "created_at": "2026-12-19T15:05:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s44460-00115-predictive-design/package.zip.b64"
-    },
-    {
-      "id": "s41467-64199-kinetic-mof",
-      "title": "不比吸附量，比扩散速度：MOF 动力学选择性让单个传感器分开并定量混合 VOC",
-      "paper": "Matavz et al., Nature Communications 16, 8347 (2025), DOI 10.1038/s41467-025-64199-z",
-      "sha256": "4697a69826e0471a03d54585c8f614d29a45ca4545ee1bf56d8d75345c85853b",
-      "size_bytes": 755917,
-      "created_at": "2026-12-18T10:25:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s41467-64199-kinetic-mof/package.zip.b64"
-    },
-    {
-      "id": "science-ade4401-pom",
-      "title": "给气味画一张地图：主气味图（POM）以人类水平描述新分子，并统一多种嗅觉任务",
-      "paper": "Lee et al., Science 381(6661), 999-1006 (2023), DOI 10.1126/science.ade4401",
-      "sha256": "68417d35696c82835b49bfd33d95ec1fed40c7ac19f8416ab3da299446812b46",
-      "size_bytes": 1598513,
-      "created_at": "2026-12-17T14:15:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/science-ade4401-pom/package.zip.b64"
-    },
-    {
-      "id": "advs-202501293-sno2-hbnc",
-      "title": "变异系数压到 5% 以下：人字形 SnO₂ 纳米柱阵列 + 深度学习，99.5% 识别七种气体",
-      "paper": "Cho et al., Advanced Science 12(25), 2501293 (2025), DOI 10.1002/advs.202501293",
-      "sha256": "d8eb20a42d7f402ccfd3c0044a7f9185e9d05e3851612c1e39d50c30da7312ca",
-      "size_bytes": 2803226,
-      "created_at": "2026-12-16T10:20:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/advs-202501293-sno2-hbnc/package.zip.b64"
-    },
-    {
-      "id": "acsnano-5c03601-celig",
-      "title": "一束激光写出电子鼻：原位氧化铈纳米颗粒-激光诱导石墨烯阵列，室温分辨九种香料气味",
-      "paper": "Lim et al., ACS Nano 19(18), 17850-17861 (2025), DOI 10.1021/acsnano.5c03601",
-      "sha256": "45475b7276fb280e546bd6069e45eaf3cb0a7e51f89cfcde012cd4cc72c38e13",
-      "size_bytes": 1582005,
-      "created_at": "2026-12-15T09:25:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/acsnano-5c03601-celig/package.zip.b64"
-    },
-    {
-      "id": "s41467-52567-olfactory-memory",
-      "title": "闻过不忘：导电 MOF 人工嗅觉记忆系统，对醛类长期记忆、对醇类短期记忆",
-      "paper": "Yin et al., Nature Communications 15, 8409 (2024), DOI 10.1038/s41467-024-52567-0",
-      "sha256": "ec26aa2719afdaf705531b8d5aea3b587710a91384c356d912d4db204a9ffc0e",
-      "size_bytes": 2273865,
-      "created_at": "2026-12-14T10:00:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s41467-52567-olfactory-memory/package.zip.b64"
-    },
-    {
-      "id": "review-neuromorphic-gas",
-      "title": "气体传感器进化为神经形态系统：从被动检测到存内嗅觉",
-      "paper": "Dominguez et al., Advanced Electronic Materials 12(2) (2026), DOI 10.1002/aelm.202500639",
-      "sha256": "949e4e680c0e5dec23ac0b700f2dff95c1d32b32d26369f1443977cb48519a41",
-      "size_bytes": 1026284,
-      "created_at": "2026-12-14T09:35:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/review-neuromorphic-gas/package.zip.b64"
-    },
-    {
-      "id": "s43016-00750-spoilage",
-      "title": "2×2 cm²、无电池、手机读数：微型无线传感器实时监测肉类腐败",
-      "paper": "Istif et al., Nature Food 4, 427-436 (2023), DOI 10.1038/s43016-023-00750-9",
-      "sha256": "5a16350fde549d9ea0538b5bf35b2411c18d6de0659d815973fc623532c9bd8c",
-      "size_bytes": 549834,
-      "created_at": "2026-12-12T10:50:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s43016-00750-spoilage/package.zip.b64"
-    },
-    {
-      "id": "review-food-olfaction",
-      "title": "给食品装个“鼻子”：AI 机器嗅觉监测新鲜度、冷链与加工全链条",
-      "paper": "Gao et al., Food Chemistry 529 (2026) 150964, DOI 10.1016/j.foodchem.2026.150964",
-      "sha256": "1f84bc04b18b5a9846e44d81a015f691d1aba4960853d0f0968fcdb9339db8ac",
-      "size_bytes": 1495495,
-      "created_at": "2026-12-12T10:35:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/review-food-olfaction/package.zip.b64"
-    },
-    {
-      "id": "review-rt-gas-sensors",
-      "title": "不用加热也能又快又灵：室温气体传感器综述精读",
-      "paper": "Hu et al., Mater. Sci. Eng. R 169 (2026) 101207, DOI 10.1016/j.mser.2026.101207",
-      "sha256": "4c4f3f4dcb2407d166ac0ed9a8d4e1c381f62a08ac9a9ed98c86c039b21258c9",
-      "size_bytes": 1030667,
-      "created_at": "2026-12-11T10:30:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/review-rt-gas-sensors/package.zip.b64"
-    },
-    {
-      "id": "s41467-42959-nh3-mof",
-      "title": "25 ppb、5 秒响应：Hoffmann 型 MOF 室温氨气传感器",
-      "paper": "Wang et al., Nat. Commun. 14, 7261 (2023), DOI 10.1038/s41467-023-42959-z",
-      "sha256": "50b4cb188ef9b64afb56e4f7afffd1c3a68490856e88e270d6cbbafe59928dda",
-      "size_bytes": 741016,
-      "created_at": "2026-12-11T09:58:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s41467-42959-nh3-mof/package.zip.b64"
-    },
-    {
-      "id": "s41467-67708-h2-pdco",
-      "title": "0.4 秒响应、40 ppb 检出：富勒烯修饰的 PdCo 纳米电阻网络氢气传感器",
-      "paper": "Ngo et al., Nat. Commun. 17, 977 (2025), DOI 10.1038/s41467-025-67708-2",
-      "sha256": "5ebdb9af2ac5e0719318f848a5ff790f17532bb3ceeea015dbc91a078258e9c0",
-      "size_bytes": 1226419,
-      "created_at": "2026-12-11T09:45:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s41467-67708-h2-pdco/package.zip.b64"
-    },
-    {
-      "id": "s41467-76707-h2s-wireless",
-      "title": "响应超 10000%、0.328 ppb 就报警：MOF 衍生 ZnO 无线硫化氢传感器",
-      "paper": "Wang et al., Nat. Commun. 17, 10251 (2026), DOI 10.1038/s41467-026-76707-w",
-      "sha256": "8828aa04b44860cd81a07254177778e5b5ad3b5c3bc43b6ab072a88a8f37aad7",
-      "size_bytes": 1140294,
-      "created_at": "2026-12-11T09:39:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/s41467-76707-h2s-wireless/package.zip.b64"
-    },
-    {
-      "id": "pnas-2531153123-pmsno2",
-      "title": "单传感器分清 6 种气体：脉冲加热的“超调峰”是关键",
-      "paper": "Chen et al., PNAS 123(12) (2026), DOI 10.1073/pnas.2531153123",
-      "sha256": "afdd56cf00ace79d0d4f8d0ec418f08e16cb1e7245d81959eefa02100aa3baaa",
-      "size_bytes": 1217740,
-      "created_at": "2026-12-10T09:34:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/pnas-2531153123-pmsno2/package.zip.b64"
-    },
-    {
-      "id": "adma-75997-photonic-nose",
-      "title": "换 DNA 序列就换“鼻子”：光子鼻分清 20 种气味",
-      "paper": "Yoon et al., Advanced Materials e75997 (2026), DOI 10.1002/adma.75997",
-      "sha256": "2e4869a517972483c500e319114016a773d2dd850db9ab48b2df3aeeacc67134",
-      "size_bytes": 2292500,
-      "created_at": "2026-12-09T14:30:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/adma-75997-photonic-nose/package.zip.b64"
-    },
-    {
-      "id": "xcrp-103548-mems-enose",
-      "title": "5 个传感器认出 6 种毒气：温度一变，指纹就现形",
-      "paper": "Li et al., Cell Reports Physical Science 7(10), 103548 (2026), DOI 10.1016/j.xcrp.2026.103548",
-      "sha256": "ccf24c7e6e7b9e29ac024819832d2d32855df15e8583d5f421a7611d70581845",
-      "size_bytes": 2062261,
-      "created_at": "2026-12-09T14:15:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/xcrp-103548-mems-enose/package.zip.b64"
-    },
-    {
-      "id": "exp-20250609-olfactory-fibres",
-      "title": "会“闻”氨气的仿生纤维：4 秒响应，45 ppb 就能检出",
-      "paper": "Liu et al., Exploration (2026), DOI 10.1002/EXP.20250609",
-      "sha256": "f40b618521bd15f52634686526b4ff13a479dfc42d8ccf7ea15c88f54c002fc1",
-      "size_bytes": 730476,
-      "created_at": "2026-12-08T09:22:00+08:00",
-      "format": "zip-base64",
-      "path": "jobs/exp-20250609-olfactory-fibres/package.zip.b64"
-    },
-    {
-      "id": "s44460-00162-waveform",
-      "title": "给气体信号“画波形”：8 种分子，10 种气体全分清",
-      "paper": "Liu et al., Nature Sensors (2026), DOI 10.1038/s44460-026-00162-9",
-      "sha256": "926c99ce8217bdac94d336d6080de6daff4db98a007d472ac4e56afaf1611811",
-      "size_bytes": 2715384,
-      "created_at": "2026-12-06T22:10:00+08:00"
-    },
-    {
-      "id": "s44460-00159-transport",
-      "title": "同一种材料分清 35 种气体：让气流来“编码”",
-      "paper": "Zhang et al., Nature Sensors (2026), DOI 10.1038/s44460-026-00159-4",
-      "sha256": "fe3ac4407b03e0ff801aa1bdc2a50577f98a0bdbddc74efb72eadc736cf71953",
-      "size_bytes": 1685231,
-      "created_at": "2026-12-05T11:46:00+08:00"
-    },
-    {
-      "id": "s41467-68940-bioce",
-      "title": "果蝇复眼搬上无人机：1027个小眼，又看又闻",
-      "paper": "Wang et al., Nature Communications (2026) 17:2259, DOI 10.1038/s41467-026-68940-0",
-      "created_at": "2026-12-05T11:36:00+08:00",
-      "sha256": "4ab65b890e791645b91dc6d455245fc966e3104e69140c56d22424536b820a3c",
-      "size_bytes": 2120809,
-      "format": "zip-base64",
-      "path": "jobs/s41467-68940-bioce/package.zip.b64"
-    },
-    {
-      "id": "s41378-01333-osn",
-      "title": "一片晶圆上的“嗅觉神经元”：NO₂检出限0.5 ppb",
-      "paper": "Zhang et al., Microsystems & Nanoengineering (2026) 12:211, DOI 10.1038/s41378-026-01333-x",
-      "created_at": "2026-12-05T11:22:00+08:00",
-      "sha256": "ce3adfe9df47effcab3d7d487329b0b929a096923ba6f1baea71d1901496f777",
-      "size_bytes": 1362341,
-      "format": "zip-base64",
-      "path": "jobs/s41378-01333-osn/package.zip.b64"
-    },
-    {
-      "id": "s44182-00104-fasensor",
-      "title": "能弯曲的“电子鼻”：紫外光照着水凝胶，室温认出甲酸",
-      "paper": "Zhang et al., npj Robotics (2026) 4:41, DOI 10.1038/s44182-026-00104-0",
-      "created_at": "2026-12-02T10:36:00+08:00",
-      "sha256": "69d15f992af0f2618041af75de7f99f2a357518c50c022b7c9d44618a566b81e",
-      "size_bytes": 1477137,
-      "format": "zip-base64",
-      "path": "jobs/s44182-00104-fasensor/package.zip.b64"
-    },
-    {
-      "id": "s41467-76850-ptno2",
-      "title": "向细胞内吞学习：铂单原子局部富集，NO₂检测550天只衰减4.6%",
-      "paper": "Jia et al., Nature Communications (2026) 17:9949, DOI 10.1038/s41467-026-76850-4",
-      "created_at": "2026-12-01T09:20:00+08:00",
-      "sha256": "a528cf26f82ccb6fc5330696422e39c021d0e7bf14ebe07c028a3905356d5f24",
-      "size_bytes": 3036981,
-      "format": "zip-base64",
-      "path": "jobs/s41467-76850-ptno2/package.zip.b64"
-    },
-    {
-      "id": "acsomega-enose-baijiu",
-      "title": "电子鼻能代替人鼻吗？用白酒做考题，MOS传感器这样回答",
-      "paper": "Li et al., ACS Omega (2023) 8(18), 16356-16363, DOI 10.1021/acsomega.3c01140",
-      "created_at": "2026-11-30T09:58:00+08:00",
-      "sha256": "454014a2be377f353176675c1777f992fc0e769987bcf66d2f49cbdaa98fa042",
-      "size_bytes": 514325,
-      "format": "zip-base64",
-      "path": "jobs/acsomega-enose-baijiu/package.zip.b64"
-    },
-    {
-      "id": "sciadv-adl2882-aos",
-      "title": "真的人类嗅觉受体+有机突触：按碳链长度认出4种短链脂肪酸",
-      "paper": "Song et al., Science Advances (2024) 10(21), DOI 10.1126/sciadv.adl2882",
-      "created_at": "2026-11-30T09:24:00+08:00",
-      "sha256": "e799ff29f9e00a3e4d5c551ac2bb071656e38bd12f7f82d80168a1b4fcf74715",
-      "size_bytes": 1313534,
-      "format": "zip-base64",
-      "path": "jobs/sciadv-adl2882-aos/package.zip.b64"
-    },
-    {
-      "id": "s42765-00754-7-oect",
-      "title": "导电聚合物“岛”：让固态有机电化学晶体管闻出5种气体",
-      "paper": "Zhang et al., Advanced Fiber Materials (2026) 8(6), DOI 10.1007/s42765-026-00754-7",
-      "created_at": "2026-11-30T09:12:00+08:00",
-      "sha256": "324df17e2c9e8efb7121d4bd3385da9cd986529b99793446b4070ece12b68bf8",
-      "size_bytes": 1584678,
-      "format": "zip-base64",
-      "path": "jobs/s42765-00754-7-oect/package.zip.b64"
-    },
-    {
-      "id": "sciadv-aec7965-mlscent",
-      "title": "16个传感器的单芯片电子鼻：闻出变质食物和坚果过敏原",
-      "paper": "Bassil et al., Science Advances (2026) 12(25), DOI 10.1126/sciadv.aec7965",
-      "created_at": "2026-11-26T20:45:00+08:00",
-      "sha256": "7b6ec540f667b7d28cc19cdda7e0d67da617c658eb77f8086b31758583cf3389",
-      "size_bytes": 1022608,
-      "format": "zip-base64",
-      "path": "jobs/sciadv-aec7965-mlscent/package.zip.b64"
-    },
-    {
-      "id": "adma-74191-vobnd",
-      "title": "视觉加嗅觉：双模态神经形态器件让气体分类准确率从52%提到98%",
-      "paper": "Chang et al., Advanced Materials (2026) 38(49), e74191, DOI 10.1002/adma.74191",
-      "created_at": "2026-11-25T15:40:00+08:00",
-      "sha256": "346c056b68208dcecdfe275385c9a62afb1cfaf3fd1de2069d63bbb340bfdf97",
-      "size_bytes": 1298046,
-      "format": "zip-base64",
-      "path": "jobs/adma-74191-vobnd/package.zip.b64"
-    },
-    {
-      "id": "sciadv-aee9266-scentronic",
-      "title": "Scentronic：能远程分享气味的人工智能嗅觉接口",
-      "paper": "Yang et al., Science Advances (2026) 12(43), DOI 10.1126/sciadv.aee9266",
-      "created_at": "2026-11-24T12:00:00+08:00",
-      "sha256": "94fda0adb4fd7571b546bcdfbf7e16f89777755d79a346994d99e18fa581b85c",
-      "size_bytes": 3130081,
-      "format": "zip-base64",
-      "path": "jobs/sciadv-aee9266-scentronic/package.zip.b64"
-    },
-    {
-      "id": "jung2026-aons",
-      "title": "具有感觉适应能力的人工智能嗅觉神经系统",
-      "paper": "Jung et al., Nature Communications (2026) 17:9963, DOI 10.1038/s41467-026-76918-1",
-      "created_at": "2026-11-22T14:25:00+08:00",
-      "sha256": "75055d5c4a3f4856b199ddaaa3533ed2f6e8a3bddd8ce23ac9947fcda2834518",
-      "size_bytes": 2034826,
-      "format": "zip-base64",
-      "path": "jobs/jung2026-aons/package.zip.b64"
-    },
-    {
-      "id": "wang2023-v2",
-      "title": "基于忆阻器的人工嗅觉系统：模拟器官损伤与空气净化",
-      "paper": "Wang et al., ACS Sensors 2023, 8, 4810-4817, DOI 10.1021/acssensors.3c02217",
-      "created_at": "2026-11-22T13:19:00+08:00",
-      "sha256": "56d4869fdb1b6dc12e59d86935b63ce9ca5dd3407abe294a12bdc6c20dad589f",
-      "size_bytes": 1345704,
-      "format": "zip-base64",
-      "path": "jobs/wang2023-v2/package.zip.b64"
-    },
-    {
-      "id": "s44287-neuromorphic-chips",
-      "title": "把鼻子做成芯片：神经形态嗅觉感知芯片综述",
-      "paper": "Zhao et al., Nature Reviews Electrical Engineering 2, 755-772 (2025), DOI 10.1038/s44287-025-00214-1",
-      "created_at": "2026-12-30T09:41:59+08:00",
-      "sha256": "b4333a6e1cdb58163633daf09b206e3e588ce45a4f43375b6f35ce7dea2f00c9",
-      "size_bytes": 1355875,
-      "format": "zip-base64",
-      "path": "jobs/s44287-neuromorphic-chips/package.zip.b64"
-    }
-  ]
+ "jobs": [
+  {
+   "id": "adma-75089-pmmo-olfactory",
+   "title": "同一种孔道、七种化学环境：周期介孔金属氧化物阵列识别七种危险气体，还能闻呼出气筛糖尿病",
+   "paper": "Deng et al., Advanced Materials 38, e75089 (2026), DOI 10.1002/adma.75089",
+   "sha256": "cdfe623d85318d9ed028995c36095d8823d24ff87072eb9d66f6d97603495a62",
+   "size_bytes": 2782416,
+   "created_at": "2026-12-29T09:21:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/adma-75089-pmmo-olfactory/package.zip.b64"
+  },
+  {
+   "id": "acssensors-6c01545-plant-vac-v2",
+   "title": "茶树被虫咬会喊疼，电子鼻听到了：温度调制阵列测植物挥发物",
+   "paper": "Cheng et al., ACS Sensors 2026, 11, 11692-11703, DOI 10.1021/acssensors.6c01545 (repush v2, fix img tags)",
+   "sha256": "989e4847789782c3192219947972479fc4efdb1e370e6635fcc36b40bb7d4f77",
+   "size_bytes": 2536825,
+   "created_at": "2026-12-28T09:55:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/acssensors-6c01545-plant-vac-v2/package.zip.b64"
+  },
+  {
+   "id": "acssensors-6c01545-plant-vac",
+   "title": "茶树被虫咬会喊疼，电子鼻听到了：温度调制阵列测植物挥发物",
+   "paper": "Cheng et al., ACS Sensors 11, 11692-11703 (2026), DOI 10.1021/acssensors.6c01545",
+   "sha256": "9bb3fbf53ecd757ca25bcb6215a073cdb2e8e2c543f356d5ffbe22fccc144904",
+   "size_bytes": 2534264,
+   "created_at": "2026-12-28T09:15:14+08:00",
+   "format": "zip-base64",
+   "path": "jobs/acssensors-6c01545-plant-vac/package.zip.b64"
+  },
+  {
+   "id": "adfm-77649-monolithic-aon",
+   "title": "不用编码电路，氢气脉冲直接当突触信号：单片人工嗅觉神经元",
+   "paper": "Lu et al., Advanced Functional Materials 36, e77649 (2026), DOI 10.1002/adfm.77649",
+   "sha256": "eb9da1e509a8f631be1deee85f815cd8726c5eeb7a3bd4bcf661932d8effcdbe",
+   "size_bytes": 1644776,
+   "created_at": "2026-12-25T09:36:35+08:00",
+   "format": "zip-base64",
+   "path": "jobs/adfm-77649-monolithic-aon/package.zip.b64"
+  },
+  {
+   "id": "adfm-79370-chiral-synapse",
+   "title": "鼻子分左右手：轴手性小分子人工嗅觉突触识别气相对映体，光照还能帮忙",
+   "paper": "Wu et al., Advanced Functional Materials (2026), e79370, DOI 10.1002/adfm.79370",
+   "sha256": "b16c10e4988dccad85faf89f6b6ea99845d645bf21f2928521fac9d90b35df18",
+   "size_bytes": 1421945,
+   "created_at": "2026-12-24T09:52:44+08:00",
+   "format": "zip-base64",
+   "path": "jobs/adfm-79370-chiral-synapse/package.zip.b64"
+  },
+  {
+   "id": "adma-202508411-ic-compatible",
+   "title": "传感器做得再灵敏，也得能进产线：IC 兼容制造 Perspective",
+   "paper": "Deng et al., Advanced Materials 38, e08411 (2026), DOI 10.1002/adma.202508411 (Perspective)",
+   "sha256": "87a6a53b2489099f1c15cdd911d35dd6f93be9394c4346092f15ba47e4f152a8",
+   "size_bytes": 1254722,
+   "created_at": "2026-12-23T10:49:27+08:00",
+   "format": "zip-base64",
+   "path": "jobs/adma-202508411-ic-compatible/package.zip.b64"
+  },
+  {
+   "id": "acssensors-6c04199-mos2-fet",
+   "title": "一个晶体管读出九个参数：单只 MoS₂ FET 多参数电学编码识别四种气体",
+   "paper": "Ding et al., ACS Sensors (2026), DOI 10.1021/acssensors.6c04199",
+   "sha256": "118e4dbdf01835a841d7a7a1e7976903943bd5b530debfb75ba166972d0123c0",
+   "size_bytes": 954063,
+   "created_at": "2026-12-23T10:10:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/acssensors-6c04199-mos2-fet/package.zip.b64"
+  },
+  {
+   "id": "adma-202521410-aroma-v2",
+   "title": "闻出是什么，也闻出在哪里：受体仿生立体嗅觉 AROMA",
+   "paper": "Zhang et al., Advanced Materials 38, e21410 (2026), DOI 10.1002/adma.202521410 (repush v2, user accidentally deleted content)",
+   "sha256": "4f8253278fc1150bf03e9b7a59a3dd9f55e73990caa68bc6d97f00a5313f1526",
+   "size_bytes": 1543921,
+   "created_at": "2026-12-22T11:25:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/adma-202521410-aroma-v2/package.zip.b64"
+  },
+  {
+   "id": "s41467-80104-hhtp-nfc",
+   "title": "把导电 MOF 做成贴纸：2 英寸柔性薄膜 + NFC，无电池测氨气",
+   "paper": "Jiang et al., Nature Communications (2026), DOI 10.1038/s41467-026-80104-8",
+   "sha256": "4818314d544ebba7c4fc75ff2977a9309c2418cfba9c24a313125e4e260a3da8",
+   "size_bytes": 1742843,
+   "created_at": "2026-12-22T11:25:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s41467-80104-hhtp-nfc/package.zip.b64"
+  },
+  {
+   "id": "adma-202521410-aroma",
+   "title": "闻出是什么，也闻出在哪里：受体仿生立体嗅觉 AROMA",
+   "paper": "Zhang et al., Advanced Materials 38, e21410 (2026), DOI 10.1002/adma.202521410",
+   "sha256": "4f8253278fc1150bf03e9b7a59a3dd9f55e73990caa68bc6d97f00a5313f1526",
+   "size_bytes": 1543921,
+   "created_at": "2026-12-22T11:20:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/adma-202521410-aroma/package.zip.b64"
+  },
+  {
+   "id": "s44460-00061-multisensory",
+   "title": "把触觉、嗅觉、味觉也传过去：沉浸式多感官通信的传感器综述",
+   "paper": "Gao et al., Nature Sensors Review (2026), DOI 10.1038/s44460-026-00061-z",
+   "sha256": "a8b44773cebbb3d3d3dcd0c5cfe87cea8f33b38aca98f55d8880f3e8edb316f1",
+   "size_bytes": 995614,
+   "created_at": "2026-12-21T20:20:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s44460-00061-multisensory/package.zip.b64"
+  },
+  {
+   "id": "s44460-00115-predictive-design",
+   "title": "终结试错：Nature Sensors 提出气体传感材料的双环预测性设计框架",
+   "paper": "Kim et al., Nature Sensors Perspective (2026), DOI 10.1038/s44460-026-00115-2",
+   "sha256": "d66a04ecb1473215d9cac340db15fa079e44a9dc43742ff3457ae89f2c6e5a30",
+   "size_bytes": 929349,
+   "created_at": "2026-12-19T15:05:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s44460-00115-predictive-design/package.zip.b64"
+  },
+  {
+   "id": "s41467-64199-kinetic-mof",
+   "title": "不比吸附量，比扩散速度：MOF 动力学选择性让单个传感器分开并定量混合 VOC",
+   "paper": "Matavz et al., Nature Communications 16, 8347 (2025), DOI 10.1038/s41467-025-64199-z",
+   "sha256": "4697a69826e0471a03d54585c8f614d29a45ca4545ee1bf56d8d75345c85853b",
+   "size_bytes": 755917,
+   "created_at": "2026-12-18T10:25:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s41467-64199-kinetic-mof/package.zip.b64"
+  },
+  {
+   "id": "science-ade4401-pom",
+   "title": "给气味画一张地图：主气味图（POM）以人类水平描述新分子，并统一多种嗅觉任务",
+   "paper": "Lee et al., Science 381(6661), 999-1006 (2023), DOI 10.1126/science.ade4401",
+   "sha256": "68417d35696c82835b49bfd33d95ec1fed40c7ac19f8416ab3da299446812b46",
+   "size_bytes": 1598513,
+   "created_at": "2026-12-17T14:15:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/science-ade4401-pom/package.zip.b64"
+  },
+  {
+   "id": "advs-202501293-sno2-hbnc",
+   "title": "变异系数压到 5% 以下：人字形 SnO₂ 纳米柱阵列 + 深度学习，99.5% 识别七种气体",
+   "paper": "Cho et al., Advanced Science 12(25), 2501293 (2025), DOI 10.1002/advs.202501293",
+   "sha256": "d8eb20a42d7f402ccfd3c0044a7f9185e9d05e3851612c1e39d50c30da7312ca",
+   "size_bytes": 2803226,
+   "created_at": "2026-12-16T10:20:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/advs-202501293-sno2-hbnc/package.zip.b64"
+  },
+  {
+   "id": "acsnano-5c03601-celig",
+   "title": "一束激光写出电子鼻：原位氧化铈纳米颗粒-激光诱导石墨烯阵列，室温分辨九种香料气味",
+   "paper": "Lim et al., ACS Nano 19(18), 17850-17861 (2025), DOI 10.1021/acsnano.5c03601",
+   "sha256": "45475b7276fb280e546bd6069e45eaf3cb0a7e51f89cfcde012cd4cc72c38e13",
+   "size_bytes": 1582005,
+   "created_at": "2026-12-15T09:25:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/acsnano-5c03601-celig/package.zip.b64"
+  },
+  {
+   "id": "s41467-52567-olfactory-memory",
+   "title": "闻过不忘：导电 MOF 人工嗅觉记忆系统，对醛类长期记忆、对醇类短期记忆",
+   "paper": "Yin et al., Nature Communications 15, 8409 (2024), DOI 10.1038/s41467-024-52567-0",
+   "sha256": "ec26aa2719afdaf705531b8d5aea3b587710a91384c356d912d4db204a9ffc0e",
+   "size_bytes": 2273865,
+   "created_at": "2026-12-14T10:00:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s41467-52567-olfactory-memory/package.zip.b64"
+  },
+  {
+   "id": "review-neuromorphic-gas",
+   "title": "气体传感器进化为神经形态系统：从被动检测到存内嗅觉",
+   "paper": "Dominguez et al., Advanced Electronic Materials 12(2) (2026), DOI 10.1002/aelm.202500639",
+   "sha256": "949e4e680c0e5dec23ac0b700f2dff95c1d32b32d26369f1443977cb48519a41",
+   "size_bytes": 1026284,
+   "created_at": "2026-12-14T09:35:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/review-neuromorphic-gas/package.zip.b64"
+  },
+  {
+   "id": "s43016-00750-spoilage",
+   "title": "2×2 cm²、无电池、手机读数：微型无线传感器实时监测肉类腐败",
+   "paper": "Istif et al., Nature Food 4, 427-436 (2023), DOI 10.1038/s43016-023-00750-9",
+   "sha256": "5a16350fde549d9ea0538b5bf35b2411c18d6de0659d815973fc623532c9bd8c",
+   "size_bytes": 549834,
+   "created_at": "2026-12-12T10:50:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s43016-00750-spoilage/package.zip.b64"
+  },
+  {
+   "id": "review-food-olfaction",
+   "title": "给食品装个“鼻子”：AI 机器嗅觉监测新鲜度、冷链与加工全链条",
+   "paper": "Gao et al., Food Chemistry 529 (2026) 150964, DOI 10.1016/j.foodchem.2026.150964",
+   "sha256": "1f84bc04b18b5a9846e44d81a015f691d1aba4960853d0f0968fcdb9339db8ac",
+   "size_bytes": 1495495,
+   "created_at": "2026-12-12T10:35:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/review-food-olfaction/package.zip.b64"
+  },
+  {
+   "id": "review-rt-gas-sensors",
+   "title": "不用加热也能又快又灵：室温气体传感器综述精读",
+   "paper": "Hu et al., Mater. Sci. Eng. R 169 (2026) 101207, DOI 10.1016/j.mser.2026.101207",
+   "sha256": "4c4f3f4dcb2407d166ac0ed9a8d4e1c381f62a08ac9a9ed98c86c039b21258c9",
+   "size_bytes": 1030667,
+   "created_at": "2026-12-11T10:30:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/review-rt-gas-sensors/package.zip.b64"
+  },
+  {
+   "id": "s41467-42959-nh3-mof",
+   "title": "25 ppb、5 秒响应：Hoffmann 型 MOF 室温氨气传感器",
+   "paper": "Wang et al., Nat. Commun. 14, 7261 (2023), DOI 10.1038/s41467-023-42959-z",
+   "sha256": "50b4cb188ef9b64afb56e4f7afffd1c3a68490856e88e270d6cbbafe59928dda",
+   "size_bytes": 741016,
+   "created_at": "2026-12-11T09:58:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s41467-42959-nh3-mof/package.zip.b64"
+  },
+  {
+   "id": "s41467-67708-h2-pdco",
+   "title": "0.4 秒响应、40 ppb 检出：富勒烯修饰的 PdCo 纳米电阻网络氢气传感器",
+   "paper": "Ngo et al., Nat. Commun. 17, 977 (2025), DOI 10.1038/s41467-025-67708-2",
+   "sha256": "5ebdb9af2ac5e0719318f848a5ff790f17532bb3ceeea015dbc91a078258e9c0",
+   "size_bytes": 1226419,
+   "created_at": "2026-12-11T09:45:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s41467-67708-h2-pdco/package.zip.b64"
+  },
+  {
+   "id": "s41467-76707-h2s-wireless",
+   "title": "响应超 10000%、0.328 ppb 就报警：MOF 衍生 ZnO 无线硫化氢传感器",
+   "paper": "Wang et al., Nat. Commun. 17, 10251 (2026), DOI 10.1038/s41467-026-76707-w",
+   "sha256": "8828aa04b44860cd81a07254177778e5b5ad3b5c3bc43b6ab072a88a8f37aad7",
+   "size_bytes": 1140294,
+   "created_at": "2026-12-11T09:39:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/s41467-76707-h2s-wireless/package.zip.b64"
+  },
+  {
+   "id": "pnas-2531153123-pmsno2",
+   "title": "单传感器分清 6 种气体：脉冲加热的“超调峰”是关键",
+   "paper": "Chen et al., PNAS 123(12) (2026), DOI 10.1073/pnas.2531153123",
+   "sha256": "afdd56cf00ace79d0d4f8d0ec418f08e16cb1e7245d81959eefa02100aa3baaa",
+   "size_bytes": 1217740,
+   "created_at": "2026-12-10T09:34:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/pnas-2531153123-pmsno2/package.zip.b64"
+  },
+  {
+   "id": "adma-75997-photonic-nose",
+   "title": "换 DNA 序列就换“鼻子”：光子鼻分清 20 种气味",
+   "paper": "Yoon et al., Advanced Materials e75997 (2026), DOI 10.1002/adma.75997",
+   "sha256": "2e4869a517972483c500e319114016a773d2dd850db9ab48b2df3aeeacc67134",
+   "size_bytes": 2292500,
+   "created_at": "2026-12-09T14:30:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/adma-75997-photonic-nose/package.zip.b64"
+  },
+  {
+   "id": "xcrp-103548-mems-enose",
+   "title": "5 个传感器认出 6 种毒气：温度一变，指纹就现形",
+   "paper": "Li et al., Cell Reports Physical Science 7(10), 103548 (2026), DOI 10.1016/j.xcrp.2026.103548",
+   "sha256": "ccf24c7e6e7b9e29ac024819832d2d32855df15e8583d5f421a7611d70581845",
+   "size_bytes": 2062261,
+   "created_at": "2026-12-09T14:15:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/xcrp-103548-mems-enose/package.zip.b64"
+  },
+  {
+   "id": "exp-20250609-olfactory-fibres",
+   "title": "会“闻”氨气的仿生纤维：4 秒响应，45 ppb 就能检出",
+   "paper": "Liu et al., Exploration (2026), DOI 10.1002/EXP.20250609",
+   "sha256": "f40b618521bd15f52634686526b4ff13a479dfc42d8ccf7ea15c88f54c002fc1",
+   "size_bytes": 730476,
+   "created_at": "2026-12-08T09:22:00+08:00",
+   "format": "zip-base64",
+   "path": "jobs/exp-20250609-olfactory-fibres/package.zip.b64"
+  },
+  {
+   "id": "s44460-00162-waveform",
+   "title": "给气体信号“画波形”：8 种分子，10 种气体全分清",
+   "paper": "Liu et al., Nature Sensors (2026), DOI 10.1038/s44460-026-00162-9",
+   "sha256": "926c99ce8217bdac94d336d6080de6daff4db98a007d472ac4e56afaf1611811",
+   "size_bytes": 2715384,
+   "created_at": "2026-12-06T22:10:00+08:00"
+  },
+  {
+   "id": "s44460-00159-transport",
+   "title": "同一种材料分清 35 种气体：让气流来“编码”",
+   "paper": "Zhang et al., Nature Sensors (2026), DOI 10.1038/s44460-026-00159-4",
+   "sha256": "fe3ac4407b03e0ff801aa1bdc2a50577f98a0bdbddc74efb72eadc736cf71953",
+   "size_bytes": 1685231,
+   "created_at": "2026-12-05T11:46:00+08:00"
+  },
+  {
+   "id": "s41467-68940-bioce",
+   "title": "果蝇复眼搬上无人机：1027个小眼，又看又闻",
+   "paper": "Wang et al., Nature Communications (2026) 17:2259, DOI 10.1038/s41467-026-68940-0",
+   "created_at": "2026-12-05T11:36:00+08:00",
+   "sha256": "4ab65b890e791645b91dc6d455245fc966e3104e69140c56d22424536b820a3c",
+   "size_bytes": 2120809,
+   "format": "zip-base64",
+   "path": "jobs/s41467-68940-bioce/package.zip.b64"
+  },
+  {
+   "id": "s41378-01333-osn",
+   "title": "一片晶圆上的“嗅觉神经元”：NO₂检出限0.5 ppb",
+   "paper": "Zhang et al., Microsystems & Nanoengineering (2026) 12:211, DOI 10.1038/s41378-026-01333-x",
+   "created_at": "2026-12-05T11:22:00+08:00",
+   "sha256": "ce3adfe9df47effcab3d7d487329b0b929a096923ba6f1baea71d1901496f777",
+   "size_bytes": 1362341,
+   "format": "zip-base64",
+   "path": "jobs/s41378-01333-osn/package.zip.b64"
+  },
+  {
+   "id": "s44182-00104-fasensor",
+   "title": "能弯曲的“电子鼻”：紫外光照着水凝胶，室温认出甲酸",
+   "paper": "Zhang et al., npj Robotics (2026) 4:41, DOI 10.1038/s44182-026-00104-0",
+   "created_at": "2026-12-02T10:36:00+08:00",
+   "sha256": "69d15f992af0f2618041af75de7f99f2a357518c50c022b7c9d44618a566b81e",
+   "size_bytes": 1477137,
+   "format": "zip-base64",
+   "path": "jobs/s44182-00104-fasensor/package.zip.b64"
+  },
+  {
+   "id": "s41467-76850-ptno2",
+   "title": "向细胞内吞学习：铂单原子局部富集，NO₂检测550天只衰减4.6%",
+   "paper": "Jia et al., Nature Communications (2026) 17:9949, DOI 10.1038/s41467-026-76850-4",
+   "created_at": "2026-12-01T09:20:00+08:00",
+   "sha256": "a528cf26f82ccb6fc5330696422e39c021d0e7bf14ebe07c028a3905356d5f24",
+   "size_bytes": 3036981,
+   "format": "zip-base64",
+   "path": "jobs/s41467-76850-ptno2/package.zip.b64"
+  },
+  {
+   "id": "acsomega-enose-baijiu",
+   "title": "电子鼻能代替人鼻吗？用白酒做考题，MOS传感器这样回答",
+   "paper": "Li et al., ACS Omega (2023) 8(18), 16356-16363, DOI 10.1021/acsomega.3c01140",
+   "created_at": "2026-11-30T09:58:00+08:00",
+   "sha256": "454014a2be377f353176675c1777f992fc0e769987bcf66d2f49cbdaa98fa042",
+   "size_bytes": 514325,
+   "format": "zip-base64",
+   "path": "jobs/acsomega-enose-baijiu/package.zip.b64"
+  },
+  {
+   "id": "sciadv-adl2882-aos",
+   "title": "真的人类嗅觉受体+有机突触：按碳链长度认出4种短链脂肪酸",
+   "paper": "Song et al., Science Advances (2024) 10(21), DOI 10.1126/sciadv.adl2882",
+   "created_at": "2026-11-30T09:24:00+08:00",
+   "sha256": "e799ff29f9e00a3e4d5c551ac2bb071656e38bd12f7f82d80168a1b4fcf74715",
+   "size_bytes": 1313534,
+   "format": "zip-base64",
+   "path": "jobs/sciadv-adl2882-aos/package.zip.b64"
+  },
+  {
+   "id": "s42765-00754-7-oect",
+   "title": "导电聚合物“岛”：让固态有机电化学晶体管闻出5种气体",
+   "paper": "Zhang et al., Advanced Fiber Materials (2026) 8(6), DOI 10.1007/s42765-026-00754-7",
+   "created_at": "2026-11-30T09:12:00+08:00",
+   "sha256": "324df17e2c9e8efb7121d4bd3385da9cd986529b99793446b4070ece12b68bf8",
+   "size_bytes": 1584678,
+   "format": "zip-base64",
+   "path": "jobs/s42765-00754-7-oect/package.zip.b64"
+  },
+  {
+   "id": "sciadv-aec7965-mlscent",
+   "title": "16个传感器的单芯片电子鼻：闻出变质食物和坚果过敏原",
+   "paper": "Bassil et al., Science Advances (2026) 12(25), DOI 10.1126/sciadv.aec7965",
+   "created_at": "2026-11-26T20:45:00+08:00",
+   "sha256": "7b6ec540f667b7d28cc19cdda7e0d67da617c658eb77f8086b31758583cf3389",
+   "size_bytes": 1022608,
+   "format": "zip-base64",
+   "path": "jobs/sciadv-aec7965-mlscent/package.zip.b64"
+  },
+  {
+   "id": "adma-74191-vobnd",
+   "title": "视觉加嗅觉：双模态神经形态器件让气体分类准确率从52%提到98%",
+   "paper": "Chang et al., Advanced Materials (2026) 38(49), e74191, DOI 10.1002/adma.74191",
+   "created_at": "2026-11-25T15:40:00+08:00",
+   "sha256": "346c056b68208dcecdfe275385c9a62afb1cfaf3fd1de2069d63bbb340bfdf97",
+   "size_bytes": 1298046,
+   "format": "zip-base64",
+   "path": "jobs/adma-74191-vobnd/package.zip.b64"
+  },
+  {
+   "id": "sciadv-aee9266-scentronic",
+   "title": "Scentronic：能远程分享气味的人工智能嗅觉接口",
+   "paper": "Yang et al., Science Advances (2026) 12(43), DOI 10.1126/sciadv.aee9266",
+   "created_at": "2026-11-24T12:00:00+08:00",
+   "sha256": "94fda0adb4fd7571b546bcdfbf7e16f89777755d79a346994d99e18fa581b85c",
+   "size_bytes": 3130081,
+   "format": "zip-base64",
+   "path": "jobs/sciadv-aee9266-scentronic/package.zip.b64"
+  },
+  {
+   "id": "jung2026-aons",
+   "title": "具有感觉适应能力的人工智能嗅觉神经系统",
+   "paper": "Jung et al., Nature Communications (2026) 17:9963, DOI 10.1038/s41467-026-76918-1",
+   "created_at": "2026-11-22T14:25:00+08:00",
+   "sha256": "75055d5c4a3f4856b199ddaaa3533ed2f6e8a3bddd8ce23ac9947fcda2834518",
+   "size_bytes": 2034826,
+   "format": "zip-base64",
+   "path": "jobs/jung2026-aons/package.zip.b64"
+  },
+  {
+   "id": "wang2023-v2",
+   "title": "基于忆阻器的人工嗅觉系统：模拟器官损伤与空气净化",
+   "paper": "Wang et al., ACS Sensors 2023, 8, 4810-4817, DOI 10.1021/acssensors.3c02217",
+   "created_at": "2026-11-22T13:19:00+08:00",
+   "sha256": "56d4869fdb1b6dc12e59d86935b63ce9ca5dd3407abe294a12bdc6c20dad589f",
+   "size_bytes": 1345704,
+   "format": "zip-base64",
+   "path": "jobs/wang2023-v2/package.zip.b64"
+  },
+  {
+   "id": "s44287-neuromorphic-chips",
+   "title": "把鼻子做成芯片：神经形态嗅觉感知芯片综述",
+   "paper": "Zhao et al., Nature Reviews Electrical Engineering 2, 755-772 (2025), DOI 10.1038/s44287-025-00214-1",
+   "created_at": "2026-12-30T09:41:59+08:00",
+   "sha256": "b4333a6e1cdb58163633daf09b206e3e588ce45a4f43375b6f35ce7dea2f00c9",
+   "size_bytes": 1355875,
+   "format": "zip-base64",
+   "path": "jobs/s44287-neuromorphic-chips/package.zip.b64"
+  },
+  {
+   "id": "s41378-024-00752-drosophila",
+   "title": "学果蝇的鼻子：18 通道 MEMS 阵列 + 轻量算法，高湿和坏一半传感器还能认气",
+   "paper": "Yue et al., Microsystems & Nanoengineering 10, 153 (2024), DOI 10.1038/s41378-024-00752-y",
+   "created_at": "2026-12-31T10:18:45+08:00",
+   "sha256": "64983c2f32a83e095bd93050e267b95f8c034ec35fd2b87ec4170b7698aca181",
+   "size_bytes": 1175126,
+   "format": "zip-base64",
+   "path": "jobs/s41378-024-00752-drosophila/package.zip.b64"
+  }
+ ]
 }
